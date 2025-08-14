@@ -1,0 +1,283 @@
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/gh/antijingoist/open-dyslexic/otf/OpenDyslexic-Regular.otf') format('opentype');
+}
+
+
+/* Reset and base */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'OpenDyslexic', sans-serif;
+  background: #f4f4f9;
+  color: #333333;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: 0.05em;
+}
+
+/* Navbar (header equivalent) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #2a3d66;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  color: white;
+}
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+  color: white;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: #ffeb3b;
+}
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+.sign-in, .start-free {
+  text-decoration: none;
+  padding: 8px 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.sign-in {
+  background: transparent;
+  color: #ffeb3b;
+}
+.sign-in:hover {
+  color: #d4cc33;
+}
+.start-free {
+  background: #4caf50;
+  color: white;
+}
+.start-free:hover {
+  background: #3d8b40;
+}
+
+/* Main content container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Reading assessment container */
+.reading-container {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(42, 61, 102, 0.1);
+  border: 1px solid #e0e0e0;
+  margin-top: 20px;
+}
+.reading-container h1 {
+  color: #2a3d66;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Instructions section */
+.instructions {
+  background: #f4f4f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #4e8af0;
+}
+.instructions h3 {
+  margin-top: 0;
+  color: #2a3d66;
+  font-size: 20px;
+  font-weight: 600;
+}
+.instructions ol {
+  padding-left: 25px;
+  margin-bottom: 15px;
+}
+.instructions li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #333333;
+}
+.instructions strong {
+  color: #4e8af0;
+}
+.instructions .tip {
+  margin-top: 15px;
+  margin-bottom: 0;
+  font-weight: 600;
+  font-style: italic;
+  color: #4caf50;
+}
+
+/* Reading passage */
+.reading-passage {
+  background: #f4f4f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 22px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  word-spacing: 6px;
+  text-align: left;
+  max-width: 70ch;
+}
+
+/* Controls (buttons) */
+.controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+.btn-primary, .btn-secondary, .btn-submit {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  font-family: 'OpenDyslexic', sans-serif;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: #4e8af0;
+  color: white;
+}
+.btn-primary:hover:not(:disabled) {
+  background: #3a7ae0;
+}
+.btn-secondary {
+  background: #4caf50;
+  color: white;
+}
+.btn-secondary:hover:not(:disabled) {
+  background: #3d8b40;
+}
+.btn-submit {
+  background: #4caf50;
+  color: white;
+}
+.btn-submit:hover:not(:disabled) {
+  background: #3d8b40;
+}
+button:disabled {
+  background: #a5aacc;
+  color: #f4f4f9;
+  cursor: not-allowed;
+}
+
+/* Status indicator */
+.status {
+  text-align: center;
+  margin: 15px 0;
+  font-style: italic;
+  color: #333333;
+  min-height: 25px;
+  font-size: 16px;
+}
+
+/* Transcript section */
+.transcript-container {
+  margin-top: 30px;
+}
+.transcript-container h2 {
+  color: #2a3d66;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+.transcript {
+  background: #f4f4f9;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 150px;
+  border: 1px solid #e0e0e0;
+  font-size: 20px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  word-spacing: 6px;
+  max-width: 70ch;
+}
+.transcript-placeholder {
+  color: #666;
+  font-style: italic;
+}
+
+/* Accessibility focus states */
+button:focus, a:focus {
+  outline: 3px solid #ffeb3b;
+  outline-offset: 2px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .auth-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+  .container {
+    padding: 15px;
+  }
+  .reading-container {
+    padding: 15px;
+  }
+  .reading-passage {
+    font-size: 20px;
+    padding: 15px;
+  }
+  .btn-primary, .btn-secondary, .btn-submit {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 400px) {
+  body {
+    font-size: 16px;
+  }
+  .reading-container h1 {
+    font-size: 28px;
+  }
+  .instructions h3 {
+    font-size: 18px;
+  }
+  .transcript-container h2 {
+    font-size: 22px;
+  }
+}

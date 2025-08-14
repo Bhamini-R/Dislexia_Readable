@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadAble - Dyslexia Reading Support</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/antijingoist/open-dyslexic/webkit.css">
+
+</head>
+<body>
+  <header class="navbar" role="banner">
+    <div class="logo">ReadAble</div>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="work.html">How It Works</a></li>
+        <li><a href="#" id="resourcesBtn" class="nav-button">Resources</a></li>
+
+        
+      </ul>
+      <div id="resourcesModal" class="modal">
+<div class="modal-content">
+  <span class="close-btn">&times;</span>
+  <h2>Resources</h2>
+
+  <h3>🗣️ Text-to-Speech (TTS) Tools</h3>
+  <ul>
+   <li>
+    <strong><a href="https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis" target="_blank">Web Speech API (Browser Built-in or speechSynthesis)</a></strong>: Use your browser’s native speech synthesis capabilities to read text aloud using JavaScript. It’s lightweight and doesn’t require external tools. 
+    
+    
+  </li></ul>
+
+  <h3>🎤 Speech-to-Text Tools</h3>
+<ul>
+  <li>
+    <strong><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API" target="_blank">Web Speech API</a></strong>:
+    A browser-based API that enables real-time speech recognition and synthesis, useful for building custom speech-to-text features in web apps.
+  </li></ul>
+
+  <h3>🎧 Audiobook Services</h3>
+  <ul>
+    <li><strong><a href="https://learningally.org" target="_blank">Learning Ally</a></strong>: Provides a vast library of human-narrated audiobooks, including textbooks and literature, tailored for individuals with dyslexia.</li>
+    <li><strong><a href="https://www.audible.com" target="_blank">Audible</a></strong>: Offers a wide range of audiobooks across genres, enabling users to listen to content, which can enhance comprehension and retention.</li>
+  </ul>
+
+  <h3>🔤 Dyslexia-Friendly Fonts</h3>
+  <ul>
+    <li><strong><a href="https://www.opendyslexic.org" target="_blank">OpenDyslexic</a></strong>: A font designed to mitigate reading errors by incorporating unique letter shapes and heavy-weighted bottoms, enhancing readability.</li>
+    <li><strong><a href="https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/accessible-communication" target="_blank">Comic Sans</a></strong>: Recognized for its legibility, this font features distinct letter shapes and spacing, making it easier for some individuals with dyslexia to read.</li>
+  </ul>
+
+  <!-- <h3>🧪 Assessment Tools</h3>
+  <ul>
+    <li><strong><a href="https://www.riversideinsights.com/solutions/woodcock-johnson" target="_blank">Woodcock-Johnson IV Tests of Achievement</a></strong>: A comprehensive set of assessments measuring various cognitive abilities, aiding in identifying specific learning challenges.</li>
+    <li><strong><a href="https://www.scribd.com/document/491186162/TESTE-VMI" target="_blank">Beery VMI (Visual-Motor Integration) Test</a></strong>: Evaluates the extent to which individuals can integrate their visual and motor abilities, useful in diagnosing visual dyslexia.</li>
+  </ul> -->
+</div>
+
+</div>
+    </nav>
+    <div class="auth-buttons">
+      <a href='login.html' class="login">Login</a>
+      <a href='signup.html' class="start-free">Start for Free</a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <section class="hero-content">
+      <h1>Empower Dyslexic Readers<br><span>With Tools That Make Reading Easier</span></h1>
+      <p>
+        ReadAble helps children and adults with dyslexia by offering tools like text-to-speech, font support, and reading overlays. Discover a better way to read and learn today.
+      </p>
+      <div class="buttons">
+        <a href="quiz.html" class="btn-primary">Try it Now</a>
+      </div>
+    </section>
+
+    <aside class="hero-visuals" aria-hidden="true">
+  <img src="undraw_design-thinking_8qg2.svg" class="feature-icon top-icon" alt="Voice tool illustration" />
+  <img src="svgviewer-output.svg" class="feature-icon bottom-icon" alt="Overlay tool illustration" />
+  <img src="undraw_reading-book_qe4h.svg" class="feature-icon middle-icon" alt="Reading dashboard preview" />
+</aside>
+
+  </main>
+  <script src="script.js"></script> 
+</body>
+</html>
